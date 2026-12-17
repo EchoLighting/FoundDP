@@ -38,6 +38,29 @@
   <img src="docs/images/m1.jpg" alt="FoundDP Overview" width="100%">
 </div>
 
+## 📦 Dataset
+
+We provide **DPDown70**, the dataset introduced in FoundDP, which consists of two scene categories (`indoors` and `outdoors`), along with a separate `test` set.
+
+For each scene, we provide stereo image pairs captured at two aperture settings (f/4 and f/8), together with their corresponding depth maps. Additionally, near-all-in-focus reference images captured at f/20 are provided for each scene.
+
+The specifications of the provided data are as follows:
+
+| Data Type | File Format | Resolution |
+| :--- | :--- | :---: |
+| Left Image | `xxx_l.JPG` | 6000 × 4000 |
+| Right Image | `xxx_r.JPG` | 6000 × 4000 |
+| Depth Map | `xxx.png` (16-bit PNG) | 1200 × 800 |
+
+All depth values are stored in millimeters (mm).
+
+
+The complete DPDown70 dataset is available for download via Baidu Netdisk:
+
+📦 **Download DPDown70:**
+
+- **Baidu Netdisk:** [DPDown70 Dataset](https://pan.baidu.com/s/1BoM6zu9oPpCJO_c91UtdYA?pwd=54zy)
+- **Extraction Code:** `54zy`
 
 # 🛠️ Code & Dataset Release Plan
 - ✅ Paper available on arXiv with citation examples
