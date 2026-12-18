@@ -74,25 +74,22 @@ We provide the trained model checkpoints on both the **DPDown70** and **NYU** da
 
 **Note:** For DPDown70, we only release the checkpoints for DDE and DG, as we empirically observe that SR and ViT Refinement (ViTR) provide only marginal performance improvements on this dataset. Interested users can train these modules following the methodology described in our paper and using the released code.
 
-# 🛠️ Code & Dataset Release Plan
-- ✅ Paper available on arXiv with citation examples
-- 🚧 Open-source FoundDP in stages:
-  - [ ] Demo
-  - [ ] Dataset
-  - [ ] Full source code
-- 🔐 Full code will be released **after the paper is officially published**
 
+## 📝 Citation
 
+If you find our work useful, please consider giving this repository a star ⭐ and citing our paper:
 
-## Citations
-We appreciate a star ⭐ if you'd like to follow future updates.
-If you find it useful, please consider citing our paper:
 ```bibtex
-@article{he2026founddp,
-  title={FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation},
-  author={He, Fengchen and Xu, Hao and Zhao, Dayang and Quan, Tingwei and Zeng, Shaoqun},
-  journal={arXiv preprint arXiv:2607.01900},
-  year={2026}
+@inproceedings{he2026founddp,
+  title     = {{FoundDP}: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation},
+  author    = {He, Fengchen and Xu, Hao and Zhao, Dayang and Quan, Tingwei and Zeng, Shaoqun},
+  booktitle = {Computer Vision -- ECCV 2026},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {17009},
+  pages     = {194--211},
+  year      = {2026},
+  publisher = {Springer, Cham},
+  doi       = {10.1007/978-3-032-37035-8_11}
 }
 ```
 
