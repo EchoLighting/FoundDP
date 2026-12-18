@@ -62,6 +62,18 @@ The complete DPDown70 dataset is available for download via Baidu Netdisk:
 - **Baidu Netdisk:** [DPDown70 Dataset](https://pan.baidu.com/s/1BoM6zu9oPpCJO_c91UtdYA?pwd=54zy)
 - **Extraction Code:** `54zy`
 
+
+## 🤖 Model Checkpoints
+
+We provide the trained model checkpoints on both the **DPDown70** and **NYU** datasets.
+
+| Dataset | Available Checkpoints | Download | Extraction Code |
+| :--- | :--- | :---: | :---: |
+| DPDown70 | DDE, DG | [Baidu Netdisk](https://pan.baidu.com/s/1Qv7qb6_hNdPxXTK9SK29dA?pwd=6kh6) | `6kh6` |
+| NYU | DDE, DDE+SR, DDE+SR+DG, DDE+SR+DG+ViTR | [Baidu Netdisk](https://pan.baidu.com/s/1eE7io4MsufMsMBG7YPtpxw?pwd=dvyb) | `dvyb` |
+
+**Note:** For DPDown70, we only release the checkpoints for DDE and DG, as we empirically observe that SR and ViT Refinement (ViTR) provide only marginal performance improvements on this dataset. Interested users can train these modules following the methodology described in our paper and using the released code.
+
 # 🛠️ Code & Dataset Release Plan
 - ✅ Paper available on arXiv with citation examples
 - 🚧 Open-source FoundDP in stages:
